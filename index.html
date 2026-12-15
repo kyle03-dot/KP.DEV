@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Kyle Pabon's personal developer portfolio. Explore my projects, skills, and journey in software development.">
+
+    <title>KP.DEV | Portfolio</title>
+
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+</head>
+
+<body id="top">
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                KP<span>.DEV</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero container">
+
+            <div class="hero-content">
+
+                <p class="hero-greeting">HELLO, WORLD! I'M</p>
+
+                <h1>Kyle Pabon.</h1>
+
+                <h2>Aspiring Software Developer.</h2>
+
+                <p class="hero-description">
+                    I build digital experiences and explore technologies
+                    to turn ideas into functional applications.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn-primary">
+                        View My Projects
+                    </a>
+
+                    <a href="about.html" class="btn-secondary">
+                        About Me
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- CODE WINDOW -->
+            <div class="hero-code">
+
+                <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="code-title">developer.js</span>
+                </div>
+
+                <div class="code-content">
+                    <pre><code>const developer = {
+    name: "Kyle Pabon",
+    role: "Software Developer",
+    learning: [
+        "JavaScript",
+        "Python",
+        "Web Development"
+    ]
+};</code></pre>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INTERACTIVE DEVELOPER TERMINAL -->
+        <section class="terminal-section container">
+
+            <div class="section-heading">
+                <p class="section-label">INTERACTIVE SPACE</p>
+                <h2>Explore My Portfolio.</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="terminal-window">
+
+                <div class="terminal-header">
+                    <div class="terminal-controls">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+
+                    <span class="terminal-title">visitor@kp-dev: ~</span>
+                    <span class="terminal-version">BASH</span>
+                </div>
+
+                <div class="terminal-body" id="terminalOutput" aria-live="polite">
+
+                    <p class="terminal-welcome">
+                        Welcome to KP.DEV interactive terminal.
+                    </p>
+
+                    <p class="terminal-muted">
+                        Type <span>help</span> to see the available commands.
+                    </p>
+
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">visitor@kp-dev:~$</span>
+                        <span>help</span>
+                    </div>
+
+                    <div class="terminal-response">
+                        <p>Available commands:</p>
+                        <p><span>about</span> &nbsp; - Learn about me</p>
+                        <p><span>projects</span> - Explore my projects</p>
+                        <p><span>skills</span> &nbsp; - View my technical skills</p>
+                        <p><span>contact</span> - Find my contact information</p>
+                        <p><span>clear</span> &nbsp; - Clear the terminal</p>
+                    </div>
+
+                </div>
+
+                <form class="terminal-input-area" id="terminalForm">
+
+                    <label for="terminalInput" class="terminal-prompt">
+                        visitor@kp-dev:~$
+                    </label>
+
+                    <input
+                        type="text"
+                        id="terminalInput"
+                        placeholder="Type a command..."
+                        autocomplete="off"
+                        spellcheck="false"
+                        aria-label="Enter a terminal command"
+                    >
+
+                    <span class="terminal-cursor"></span>
+
+                </form>
+
+                <div class="terminal-footer">
+                    <span>INTERACTIVE TERMINAL</span>
+                    <span>HTML · CSS · JAVASCRIPT</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section container">
+
+            <div class="section-heading">
+                <p class="section-label">01 — ABOUT ME</p>
+                <h2>A little about me.</h2>
+                <div class="heading-line"></div>
+            </div>
+
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <p>
+                        I'm a Computer Science student with an interest
+                        in software development and technology. I enjoy
+                        exploring new tools, learning programming
+                        languages, and building applications that solve
+                        practical problems.
+                    </p>
+
+                    <p>
+                        Currently, I'm strengthening my foundations
+                        in frontend development and Python while
+                        expanding my knowledge of software development.
+                    </p>
+
+                    <a href="about.html" class="about-link">
+                        More About Me <span>&rarr;</span>
+                    </a>
+
+                </div>
+
+
+                <div class="about-highlights">
+
+                    <div class="highlight-card">
+                        <h3>01</h3>
+                        <h4>Continuous Learning</h4>
+                        <p>
+                            Always exploring new technologies
+                            and improving my skills.
+                        </p>
+                    </div>
+
+                    <div class="highlight-card">
+                        <h3>02</h3>
+                        <h4>Problem Solving</h4>
+                        <p>
+                            Enjoying the process of turning
+                            ideas into working solutions.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PROJECTS SECTION -->
+        <section class="projects-section container">
+
+            <div class="section-heading">
+                <p class="section-label">02 — MY WORK</p>
+                <h2>Featured Projects.</h2>
+                <div class="heading-line"></div>
+            </div>
+
+
+            <div class="projects-carousel">
+
+                <div class="projects-grid" id="featuredProjects">
+
+                    <!-- PROJECT 1: STUDYFLOW -->
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <img
+                                src="assets/images/studyflow-preview.png"
+                                alt="StudyFlow Student Productivity Manager"
+                            >
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-top">
+                                <span class="project-number">01</span>
+                                <span class="project-status">In Progress</span>
+                            </div>
+
+                            <h3>StudyFlow – Student Productivity Manager</h3>
+
+                            <p>
+                                A web-based productivity application designed
+                                to help students organize academic tasks,
+                                manage deadlines, and monitor their progress.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>SQLite</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2: PERSONAL PORTFOLIO -->
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <img
+                                src="assets/images/kp-portfolio-preview.png"
+                                alt="KP.DEV Personal Portfolio Website"
+                            >
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-top">
+                                <span class="project-number">02</span>
+                                <span class="project-status">In Progress</span>
+                            </div>
+
+                            <h3>Personal Portfolio</h3>
+
+                            <p>
+                                A personal website showcasing my background,
+                                technical skills, projects, and progress
+                                as an aspiring developer.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 3: FUTURE PROJECT -->
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <img
+                                src="assets/images/future-project-preview.png"
+                                alt="Future Project Preview"
+                            >
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-top">
+                                <span class="project-number">03</span>
+                                <span class="project-status">Coming Soon</span>
+                            </div>
+
+                            <h3>Future Project</h3>
+
+                            <p>
+                                A new project where I can apply my programming
+                                knowledge, explore new technologies, and
+                                improve my development skills.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>To Be Decided</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- CAROUSEL NAVIGATION -->
+                <div class="projects-navigation">
+
+                    <div class="project-arrows">
+
+                        <button
+                            class="project-arrow"
+                            id="prevProject"
+                            type="button"
+                            aria-label="Previous projects"
+                        >
+                            &larr;
+                        </button>
+
+                        <button
+                            class="project-arrow"
+                            id="nextProject"
+                            type="button"
+                            aria-label="Next projects"
+                        >
+                            &rarr;
+                        </button>
+
+                    </div>
+
+                    <span class="project-counter" id="projectCounter">
+                        01 / 02
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="projects-more">
+                <a href="projects.html" class="about-link">
+                    View All Projects <span>&rarr;</span>
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS PREVIEW SECTION -->
+        <section class="skills-section container">
+
+            <div class="section-heading">
+                <p class="section-label">03 — MY EXPERTISE</p>
+                <h2>Technologies I Work With.</h2>
+                <div class="heading-line"></div>
+            </div>
+
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>Frontend Development</h3>
+                    <p>
+                        Building the structure, design, and interaction
+                        of websites.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <p>
+                        Learning programming fundamentals and
+                        application development.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>C</span>
+                    </div>
+                </div>
+
+
+                <div class="skill-card">
+                    <h3>Database</h3>
+                    <p>
+                        Working with databases and learning how
+                        to manage information.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>MySQL</span>
+                        <span>SQL</span>
+                    </div>
+                </div>
+
+
+                <div class="skill-card">
+                    <h3>Tools & Version Control</h3>
+                    <p>
+                        Exploring tools that support software
+                        development and collaboration.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="skills-more">
+                <a href="skills.html" class="about-link">
+                    Explore My Skills <span>&rarr;</span>
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    KP<span>.DEV</span>
+                </a>
+
+                <p>
+                    Building, learning, and improving
+                    one project at a time.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom container">
+
+            <p>&copy; 2026 KP.DEV. All rights reserved.</p>
+
+            <a href="#top">Back to Top &uarr;</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

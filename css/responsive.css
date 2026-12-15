@@ -1,0 +1,766 @@
+
+/* ========================================
+   KP.DEV - RESPONSIVE DESIGN
+======================================== */
+
+
+/* ========================================
+   TABLETS AND SMALL LAPTOPS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .container {
+        width: 88%;
+    }
+
+    /* HERO */
+
+    .hero {
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 52px;
+    }
+
+    .hero-code {
+        max-width: 420px;
+    }
+
+    /* ABOUT PAGE */
+
+    .about-hero {
+        gap: 35px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 46px;
+    }
+
+    /* DEVELOPER JOURNEY */
+
+    .journey-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 88%;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 70px;
+        padding-bottom: 60px;
+        gap: 40px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-content h2 {
+        font-size: 26px;
+    }
+
+    .hero-code {
+        width: 100%;
+        max-width: 100%;
+    }
+
+
+    /* HOME ABOUT SECTION */
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-highlights {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* ABOUT PAGE HERO */
+
+    .about-hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .about-hero-content {
+        width: 100%;
+    }
+
+    .about-hero-content h1 {
+        font-size: 42px;
+    }
+
+    .about-profile {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+    }
+
+
+    /* DEVELOPER JOURNEY */
+
+    .journey-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* CURRENT FOCUS */
+
+    .focus-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* PROJECTS PAGE */
+
+    .projects-hero {
+        padding-top: 70px;
+        padding-bottom: 50px;
+    }
+
+    .projects-cta {
+        padding: 35px 25px;
+    }
+
+    .projects-cta h2 {
+        font-size: 26px;
+    }
+
+    .project-image {
+        height: 220px;
+    }
+
+
+    /* HOME PROJECT CAROUSEL */
+
+    .projects-carousel .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-carousel .project-image {
+        height: 280px;
+    }
+
+    .projects-carousel .project-content p {
+        min-height: 0;
+    }
+
+
+    /* SKILLS */
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* FOOTER */
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE PHONES
+======================================== */
+
+@media (max-width: 576px) {
+
+    .container {
+        width: 90%;
+    }
+
+
+    /* NAVIGATION */
+
+    .navbar {
+        gap: 18px;
+        padding: 20px 0;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+
+    /* GENERAL SECTION SPACING */
+
+    .about-section,
+    .journey-section,
+    .focus-section,
+    .interests-section,
+    .skills-section,
+    .projects-section {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        padding-top: 55px;
+        padding-bottom: 50px;
+        gap: 35px;
+    }
+
+    .hero-greeting {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content h2 {
+        font-size: 23px;
+        line-height: 1.4;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        padding: 12px 17px;
+        font-size: 13px;
+    }
+
+
+    /* CODE WINDOW */
+
+    .code-content {
+        padding: 18px;
+    }
+
+    .code-content pre {
+        font-size: 11px;
+        line-height: 1.9;
+    }
+
+
+    /* HOME ABOUT SECTION */
+
+    .about-content {
+        gap: 30px;
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-card {
+        padding: 22px;
+    }
+
+
+    /* ABOUT PAGE HERO */
+
+    .about-hero {
+        padding-top: 55px;
+        padding-bottom: 45px;
+        gap: 35px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .about-intro {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .about-profile {
+        padding: 18px;
+    }
+
+    .profile-image {
+        height: 220px;
+    }
+
+    .profile-placeholder {
+        min-height: 200px;
+    }
+
+
+    /* DEVELOPER JOURNEY */
+
+    .journey-content {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .journey-item {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .journey-item h3 {
+        font-size: 16px;
+    }
+
+    .journey-item p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+
+    /* CURRENT FOCUS */
+
+    .focus-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .focus-card {
+        padding: 22px;
+    }
+
+
+    /* INTERESTS */
+
+    .interests-content {
+        padding: 22px;
+    }
+
+    .interests-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .interest-tags {
+        gap: 10px;
+    }
+
+    .interest-tags span {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+
+    /* GOALS */
+
+    .goals-section {
+        width: 90%;
+        margin: 40px auto 60px;
+        padding: 0;
+    }
+
+    .goals-content {
+        padding: 28px 22px;
+    }
+
+    .goals-content h2 {
+        font-size: 30px;
+    }
+
+    .goals-content > p:not(.section-label) {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+
+    /* PROJECTS PAGE */
+
+    .projects-hero h1 {
+        font-size: 38px;
+    }
+
+    .projects-section .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-section .project-image {
+        height: 190px;
+    }
+
+    .project-info {
+        padding: 20px;
+    }
+
+    .project-info h3 {
+        font-size: 18px;
+    }
+
+
+    /* HOME PROJECT CAROUSEL */
+
+    .projects-carousel .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .projects-carousel .project-card {
+        padding: 0 0 22px;
+    }
+
+    .projects-carousel .project-image {
+        height: 220px;
+    }
+
+    .projects-carousel .project-content {
+        padding: 0 18px;
+    }
+
+    .projects-carousel .project-content h3 {
+        font-size: 17px;
+    }
+
+    .projects-carousel .project-content p {
+        font-size: 13px;
+    }
+
+    .projects-navigation {
+        margin-top: 20px;
+    }
+
+
+    /* SKILLS */
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        padding-top: 35px;
+    }
+
+    .footer-content {
+        align-items: flex-start;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+}
+
+
+/* ========================================
+   VERY SMALL PHONES
+======================================== */
+
+@media (max-width: 380px) {
+
+    .container {
+        width: 92%;
+    }
+
+
+    /* NAVIGATION */
+
+    .nav-links {
+        gap: 10px 13px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+
+    /* HERO */
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+
+    /* ABOUT */
+
+    .about-hero-content h1 {
+        font-size: 31px;
+    }
+
+
+    /* SECTION HEADINGS */
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+
+    /* PROJECTS */
+
+    .projects-carousel .project-image {
+        height: 190px;
+    }
+
+}
+
+
+/* =================================
+   SKILLS PAGE RESPONSIVE
+================================= */
+
+@media (max-width: 1024px) {
+
+    .technical-skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .skills-hero {
+        padding: 70px 0 55px;
+    }
+
+    .technical-skills-section {
+        padding: 25px 0 50px;
+    }
+
+    .technical-skill-card {
+        padding: 22px;
+    }
+
+    .technical-skill-card > p {
+        min-height: auto;
+    }
+
+    .learning-section {
+        padding: 20px 0 60px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .technical-skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-hero h1 {
+        font-size: 38px;
+    }
+
+    .learning-content {
+        padding: 22px;
+    }
+
+}
+
+
+/* Contact Page Responsive */
+
+@media (max-width: 768px) {
+
+    .contact-hero {
+        padding: 70px 0 55px;
+    }
+
+    .contact-section {
+        padding: 25px 0 50px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .message-section {
+        padding: 20px 0 60px;
+    }
+
+    .message-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 25px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .contact-hero h1 {
+        font-size: 38px;
+    }
+
+    .contact-card {
+        padding: 20px;
+    }
+
+    .message-container {
+        padding: 20px;
+    }
+}
+
+
+/* ==============================
+   CONTACT PAGE RESPONSIVE
+============================== */
+
+@media (max-width: 1024px) {
+
+    .message-container {
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    /* Contact Hero */
+    .contact-hero {
+        padding: 70px 0 55px;
+    }
+
+
+    /* Contact Information */
+    .contact-section {
+        padding: 25px 0 50px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Message Section */
+    .message-section {
+        padding: 20px 0 60px;
+    }
+
+    .message-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .message-description {
+        max-width: 100%;
+    }
+
+    .contact-form {
+        max-width: 100%;
+        justify-self: stretch;
+    }
+
+    .form-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .contact-hero h1 {
+        font-size: 38px;
+    }
+
+    .contact-card {
+        padding: 18px;
+    }
+
+    .message-container {
+        padding: 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+}
